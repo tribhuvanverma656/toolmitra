@@ -52,6 +52,7 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.14;letter-spacin
 .section-heading h2,.split-feature h2{font-size:clamp(2rem,4vw,3rem);margin:0}
 .section-heading>p{max-width:390px;color:var(--muted);margin:0}
 .tools-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}
+.secondary-tools{margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line)}.secondary-tools h3{margin:0 0 1rem;color:var(--muted);font-size:1.05rem}.secondary-tools .tools-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .tool-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.25rem;display:flex;flex-direction:column;min-height:225px;transition:transform .18s,box-shadow .18s,border-color .18s}
 .tools-grid a:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--accent)}
 .tool-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:.8rem;margin-bottom:1.1rem}
