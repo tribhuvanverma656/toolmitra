@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ToolMitra">
+  <rect width="64" height="64" rx="18" fill="#087e75"/>
+  <path fill="#fff" d="M10 18h22v6H24v23h-6V24h-8zm27 0h6l8 11 8-11h5v29h-6V28l-7 9-7-9v19h-6z"/>
+</svg>
